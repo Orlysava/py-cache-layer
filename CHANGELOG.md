@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-24
+
+- feat: add core cache decorators implementation
+
 ## 2026-05-22
 
 - wip: Redis backend module skeleton
