@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-25
+
+- feat: implement TTL support interface
+
 ## 2026-05-24
 
 - feat: add core cache decorators implementation
