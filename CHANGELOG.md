@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-27
+
+- feat: add validation logic
+
 ## 2026-05-25
 
 - feat: implement TTL support interface
