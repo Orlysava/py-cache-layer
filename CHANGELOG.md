@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-05-28
+
+- test: add initial test suite
+
 ## 2026-05-27
 
 - feat: add validation logic
