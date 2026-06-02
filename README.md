@@ -142,3 +142,5 @@ MIT — see [LICENSE](LICENSE)
 <!-- history: 2026-05-25 -->
 
 <!-- history: 2026-05-28 -->
+
+<!-- history: 2026-06-02 -->

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-06-02
+
+- feat: improve memory backend handling
+
 ## 2026-05-28
 
 - test: add initial test suite
