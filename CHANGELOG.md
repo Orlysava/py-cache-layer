@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-06-06
+
+- docs: update README with examples
+
 ## 2026-06-04
 
 - test: expand test coverage
