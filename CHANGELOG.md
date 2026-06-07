@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 2026-06-07
+
+- chore: update dependencies
+
 ## 2026-06-06
 
 - docs: update README with examples
